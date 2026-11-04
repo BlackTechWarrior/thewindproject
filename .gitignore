@@ -1,0 +1,45 @@
+# Everything hidden: CCS project settings, editor settings, agent files, OS files
+.*
+!.gitignore
+!.gitattributes
+
+# To let teammates import the CCS project instead of creating their own,
+# remove the # from these lines:
+# !.project
+# !.cproject
+# !.ccsproject
+
+# Builds and CCS-generated folders
+Debug/
+Release/
+targetConfigs/
+dvt/
+*.out
+*.obj
+*.o
+*.d
+*.map
+*.opt
+*.pp
+*.rl
+*.lst
+
+# Python
+__pycache__/
+*.pyc
+
+# Agent instructions and notes
+CLAUDE.md
+AGENTS.md
+GEMINI.md
+
+# OS and editor leftovers
+Thumbs.db
+Desktop.ini
+*.bak
+*.tmp
+*~
+
+# Keep these. They are not ignored: .c and .h files, the startup file (it holds
+# your vector table edits), the .cmd linker script, codemap.py, CODEMAP.html,
+# codemap_history.jsonl, and the assignment PDF.
