@@ -19,7 +19,7 @@ int main () {
     initSystemClockTo40Mhz();
     initUart0(); // sets up the terminal to comm from the driver, sensor, board
     initWTimer(); // sets up the timer module for the ultrasonic math computation
-    initUltrasonicSensor(); // self-explanatory lol
+    initUltrasonicSensor(); // self-explanatory
 
     // sets up the IN pins for the motor driver
     gpioStruct_t cfg = {
